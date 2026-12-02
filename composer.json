@@ -1,0 +1,86 @@
+{
+    "name": "blokbay/shopware-donations",
+    "description": "Crypto donations in USDT, USDC, ETH, BTC and SOL straight to your wallet: donation page and Shopping Experiences block with suggested amounts and purposes. 1% per donation.",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "keywords": [
+        "shopware",
+        "shopware6",
+        "crypto donations",
+        "donate button",
+        "donations",
+        "crypto payments",
+        "usdt",
+        "usdc",
+        "bitcoin",
+        "non-custodial",
+        "blokbay"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Blokbay",
+            "homepage": "https://blokbay.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "shopware/core": "~6.7.0",
+        "shopware/storefront": "~6.7.0",
+        "blokbay/shopware-payment": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Blokbay\\Donations\\": "src/"
+        }
+    },
+    "extra": {
+        "shopware-plugin-class": "Blokbay\\Donations\\BlokbayDonations",
+        "plugin-icon": "src/Resources/config/plugin.png",
+        "copyright": "(c) Blokbay",
+        "label": {
+            "en-GB": "Blokbay Crypto Donations",
+            "it-IT": "Blokbay: Donazioni in crypto",
+            "fr-FR": "Blokbay: Dons en crypto",
+            "de-DE": "Blokbay: Krypto-Spenden",
+            "es-ES": "Blokbay: Donaciones en cripto",
+            "pt-BR": "Blokbay: Doações em cripto",
+            "ru-RU": "Blokbay: Крипто-пожертвования",
+            "zh-CN": "Blokbay: 加密货币捐款",
+            "ja-JP": "Blokbay: 暗号資産での寄付",
+            "hi-IN": "Blokbay: क्रिप्टो दान",
+            "ko-KR": "Blokbay: 암호화폐 기부",
+            "tr-TR": "Blokbay: Kripto bağışlar",
+            "id-ID": "Blokbay: Donasi kripto",
+            "ar-SA": "Blokbay: تبرعات بالعملات الرقمية",
+            "vi-VN": "Blokbay: Quyên góp bằng crypto",
+            "pl-PL": "Blokbay: Darowizny w krypto"
+        },
+        "description": {
+            "en-GB": "Crypto donations in USDT, USDC, ETH, BTC and SOL straight to your wallet: donation page and Shopping Experiences block with suggested amounts and purposes. 1% per donation.",
+            "it-IT": "Accetta donazioni in crypto (USDT, USDC, ETH, BTC, SOL) con importi suggeriti, importo libero e causale.",
+            "fr-FR": "Accepte des dons en crypto (USDT, USDC, ETH, BTC, SOL) avec montants suggérés, montant libre et objet.",
+            "de-DE": "Krypto-Spenden in USDT, USDC, ETH, BTC und SOL direkt in Ihr Wallet: Spendenseite und Erlebniswelt-Block mit Betragsvorschlägen und Zwecken. 1 % pro Spende, ohne Verwahrung.",
+            "es-ES": "Acepta donaciones en cripto (USDT, USDC, ETH, BTC, SOL) con importes sugeridos, importe libre y concepto.",
+            "pt-BR": "Aceite doações em cripto (USDT, USDC, ETH, BTC, SOL) com valores sugeridos, valor livre e finalidade.",
+            "ru-RU": "Принимай крипто-пожертвования (USDT, USDC, ETH, BTC, SOL) с предлагаемыми суммами, своей суммой и назначением.",
+            "zh-CN": "接受加密货币捐款（USDT、USDC、ETH、BTC、SOL），支持建议金额、自定义金额和用途。",
+            "ja-JP": "おすすめ金額、自由な金額、目的を選べる暗号資産（USDT、USDC、ETH、BTC、SOL）の寄付を受け付けます。",
+            "hi-IN": "सुझाई गई राशियों, अपनी राशि और उद्देश्य के साथ क्रिप्टो दान (USDT, USDC, ETH, BTC, SOL) स्वीकार करें।",
+            "ko-KR": "추천 금액, 직접 입력 금액, 목적을 지원하는 암호화폐 기부(USDT, USDC, ETH, BTC, SOL)를 받으세요.",
+            "tr-TR": "Önerilen tutarlar, serbest tutar ve amaç ile kripto bağış (USDT, USDC, ETH, BTC, SOL) kabul et.",
+            "id-ID": "Terima donasi kripto (USDT, USDC, ETH, BTC, SOL) dengan nominal yang disarankan, nominal bebas, dan tujuan.",
+            "ar-SA": "اقبل التبرعات بالعملات الرقمية (USDT وUSDC وETH وBTC وSOL) مع مبالغ مقترحة ومبلغ حر وغرض.",
+            "vi-VN": "Nhận quyên góp bằng crypto (USDT, USDC, ETH, BTC, SOL) với số tiền gợi ý, số tiền tự nhập và mục đích.",
+            "pl-PL": "Przyjmuj darowizny w krypto (USDT, USDC, ETH, BTC, SOL) z sugerowanymi kwotami, własną kwotą i celem."
+        },
+        "manufacturerLink": {
+            "en-GB": "https://blokbay.com",
+            "de-DE": "https://blokbay.com"
+        },
+        "supportLink": {
+            "en-GB": "https://blokbay.com/docs/api",
+            "de-DE": "https://blokbay.com/docs/api"
+        }
+    }
+}

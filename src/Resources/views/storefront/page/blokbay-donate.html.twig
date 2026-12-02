@@ -1,0 +1,11 @@
+{% sw_extends '@Storefront/storefront/base.html.twig' %}
+
+{% block base_content %}
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                {% sw_include '@BlokbayDonations/storefront/component/blokbay-donate-form.html.twig' with {donate: blokbayDonate} %}
+            </div>
+        </div>
+    </div>
+{% endblock %}

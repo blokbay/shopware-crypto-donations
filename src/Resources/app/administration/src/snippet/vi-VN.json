@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Quyên góp bằng crypto",
+        "empty": "Chưa có khoản quyên góp crypto nào.",
+        "col": {
+            "date": "Ngày",
+            "donation": "Khoản quyên góp",
+            "purpose": "Mục đích",
+            "status": "Trạng thái",
+            "email": "Email",
+            "transaction": "Giao dịch"
+        },
+        "status": {
+            "pending": "Đang chờ thanh toán",
+            "paid": "Đã thanh toán",
+            "expired": "Không thanh toán kịp thời hạn"
+        },
+        "total": "Tổng đã nhận",
+        "refresh": "Làm mới",
+        "cms": {
+            "name": "Nút quyên góp crypto",
+            "description": "Nhận quyên góp bằng crypto (USDT, USDC, ETH, BTC, SOL) với số tiền gợi ý, số tiền tự nhập và mục đích.",
+            "title": "Tiêu đề",
+            "amounts": "Số tiền gợi ý (cách nhau bằng dấu phẩy)",
+            "currency": "Tiền tệ",
+            "allowCustom": "Cho phép người quyên góp tự nhập số tiền",
+            "min": "Tối thiểu",
+            "max": "Tối đa",
+            "purpose": "Mục đích quyên góp",
+            "purposeHelp": "Một mục đích được hiển thị dưới dạng văn bản. Nhiều mục đích, cách nhau bằng dấu phẩy, sẽ thành danh sách để người quyên góp chọn.",
+            "button": "Chữ trên nút",
+            "thanks": "Lời cảm ơn",
+            "thanksHelp": "Hiển thị cho người quyên góp sau khi thanh toán. Để trống để dùng lời nhắn mặc định.",
+            "askEmail": "Hiện ô email không bắt buộc",
+            "defaults": "Để trống một trường để dùng giá trị trong cài đặt plugin."
+        }
+    }
+}

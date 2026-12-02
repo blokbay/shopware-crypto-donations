@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "In Krypto spenden",
+        "amount": "Betrag",
+        "other": "Anderer Betrag (%range%)",
+        "purpose": "Zweck",
+        "email": "E-Mail (optional)",
+        "info": "Zahle mit USDT, USDC, ETH, BTC oder SOL aus deiner Wallet oder von einer Börse. Deine Spende geht direkt an unsere Wallet.",
+        "errRange": "Bitte wähle einen Betrag zwischen %min% und %max%.",
+        "errLimit": "Zu viele Versuche. Bitte warte ein paar Minuten und versuche es erneut.",
+        "errCreate": "Die Krypto-Zahlung konnte nicht erstellt werden. Bitte versuche es später erneut.",
+        "errExpired": "Die Seite war abgelaufen. Bitte versuche es erneut.",
+        "description": "Spende an %name%",
+        "thanks": {
+            "title": "Danke für deine Spende!",
+            "received": "Deine Spende von %amount% ist eingegangen.",
+            "pending": "Deine Spende von %amount% wird auf der Blockchain bestätigt. Das kann ein paar Minuten dauern.",
+            "cancelled": "Die Spende wurde nicht abgeschlossen. Du kannst es jederzeit erneut versuchen."
+        },
+        "purposeLine": "Zweck: %purpose%",
+        "back": "Zurück"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Donasi kripto",
+        "empty": "Belum ada donasi kripto.",
+        "col": {
+            "date": "Tanggal",
+            "donation": "Donasi",
+            "purpose": "Tujuan",
+            "status": "Status",
+            "email": "Email",
+            "transaction": "Transaksi"
+        },
+        "status": {
+            "pending": "Menunggu pembayaran",
+            "paid": "Dibayar",
+            "expired": "Tidak dibayar tepat waktu"
+        },
+        "total": "Total diterima",
+        "refresh": "Muat ulang",
+        "cms": {
+            "name": "Tombol donasi kripto",
+            "description": "Terima donasi kripto (USDT, USDC, ETH, BTC, SOL) dengan nominal yang disarankan, nominal bebas, dan tujuan.",
+            "title": "Judul",
+            "amounts": "Nominal yang disarankan (dipisah koma)",
+            "currency": "Mata uang",
+            "allowCustom": "Izinkan donatur mengetik nominalnya sendiri",
+            "min": "Minimum",
+            "max": "Maksimum",
+            "purpose": "Tujuan donasi",
+            "purposeHelp": "Satu tujuan ditampilkan sebagai teks. Beberapa tujuan, dipisah koma, menjadi daftar yang bisa dipilih donatur.",
+            "button": "Teks tombol",
+            "thanks": "Pesan terima kasih",
+            "thanksHelp": "Ditampilkan ke donatur setelah pembayaran. Kosongkan untuk pesan bawaan.",
+            "askEmail": "Tampilkan kolom email opsional",
+            "defaults": "Biarkan kolom kosong untuk memakai nilai dari pengaturan plugin."
+        }
+    }
+}

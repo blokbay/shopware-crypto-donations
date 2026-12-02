@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "암호화폐 기부",
+        "empty": "아직 암호화폐 기부가 없습니다.",
+        "col": {
+            "date": "날짜",
+            "donation": "기부",
+            "purpose": "목적",
+            "status": "상태",
+            "email": "이메일",
+            "transaction": "거래"
+        },
+        "status": {
+            "pending": "결제 대기 중",
+            "paid": "결제 완료",
+            "expired": "기한 내 미결제"
+        },
+        "total": "총 수령액",
+        "refresh": "새로 고침",
+        "cms": {
+            "name": "암호화폐 기부 버튼",
+            "description": "추천 금액, 직접 입력 금액, 목적을 지원하는 암호화폐 기부(USDT, USDC, ETH, BTC, SOL)를 받으세요.",
+            "title": "제목",
+            "amounts": "추천 금액(쉼표로 구분)",
+            "currency": "통화",
+            "allowCustom": "기부자가 금액을 직접 입력할 수 있게 하기",
+            "min": "최소",
+            "max": "최대",
+            "purpose": "기부 목적",
+            "purposeHelp": "목적이 하나면 텍스트로 표시됩니다. 쉼표로 구분한 여러 목적은 기부자가 고르는 목록이 됩니다.",
+            "button": "버튼 텍스트",
+            "thanks": "감사 메시지",
+            "thanksHelp": "결제 후 기부자에게 표시됩니다. 비워 두면 기본 메시지를 사용합니다.",
+            "askEmail": "선택 이메일 입력란 표시",
+            "defaults": "필드를 비워 두면 플러그인 설정 값을 사용합니다."
+        }
+    }
+}

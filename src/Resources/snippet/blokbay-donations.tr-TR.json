@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Kripto ile bağış yap",
+        "amount": "Tutar",
+        "other": "Başka tutar (%range%)",
+        "purpose": "Amaç",
+        "email": "E-posta (isteğe bağlı)",
+        "info": "Cüzdanından veya bir borsadan USDT, USDC, ETH, BTC ya da SOL ile öde. Bağışın doğrudan cüzdanımıza gelir.",
+        "errRange": "Lütfen %min% ile %max% arasında bir tutar seç.",
+        "errLimit": "Çok fazla deneme. Birkaç dakika bekleyip tekrar dene.",
+        "errCreate": "Kripto ödeme oluşturulamadı. Lütfen daha sonra tekrar dene.",
+        "errExpired": "Sayfanın süresi dolmuştu. Lütfen tekrar dene.",
+        "description": "%name% için bağış",
+        "thanks": {
+            "title": "Bağışın için teşekkürler!",
+            "received": "%amount% tutarındaki bağışın alındı.",
+            "pending": "%amount% tutarındaki bağışın blokzincirde onaylanıyor. Bu birkaç dakika sürebilir.",
+            "cancelled": "Bağış tamamlanmadı. İstediğin zaman tekrar deneyebilirsin."
+        },
+        "purposeLine": "Amaç: %purpose%",
+        "back": "Geri"
+    }
+}

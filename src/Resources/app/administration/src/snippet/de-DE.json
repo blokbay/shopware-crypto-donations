@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Krypto-Spenden",
+        "empty": "Noch keine Krypto-Spenden.",
+        "col": {
+            "date": "Datum",
+            "donation": "Spende",
+            "purpose": "Zweck",
+            "status": "Status",
+            "email": "E-Mail",
+            "transaction": "Transaktion"
+        },
+        "status": {
+            "pending": "Wartet auf Zahlung",
+            "paid": "Bezahlt",
+            "expired": "Nicht rechtzeitig bezahlt"
+        },
+        "total": "Insgesamt erhalten",
+        "refresh": "Aktualisieren",
+        "cms": {
+            "name": "Krypto-Spendenbutton",
+            "description": "Nimm Krypto-Spenden (USDT, USDC, ETH, BTC, SOL) mit vorgeschlagenen Beträgen, freiem Betrag und Verwendungszweck an.",
+            "title": "Titel",
+            "amounts": "Vorgeschlagene Beträge (durch Kommas getrennt)",
+            "currency": "Währung",
+            "allowCustom": "Spender dürfen den Betrag selbst eingeben",
+            "min": "Minimum",
+            "max": "Maximum",
+            "purpose": "Verwendungszweck der Spende",
+            "purposeHelp": "Ein Zweck wird als Text angezeigt. Mehrere Zwecke, durch Kommas getrennt, werden zu einer Liste, aus der der Spender wählt.",
+            "button": "Text der Schaltfläche",
+            "thanks": "Dankesnachricht",
+            "thanksHelp": "Wird dem Spender nach der Zahlung angezeigt. Leer lassen für die Standardnachricht.",
+            "askEmail": "Ein optionales E-Mail-Feld anzeigen",
+            "defaults": "Lassen Sie ein Feld leer, um den Wert aus den Plugin-Einstellungen zu verwenden."
+        }
+    }
+}

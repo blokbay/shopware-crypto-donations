@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Donar en cripto",
+        "amount": "Importe",
+        "other": "Otro importe (%range%)",
+        "purpose": "Concepto",
+        "email": "Email (opcional)",
+        "info": "Paga con USDT, USDC, ETH, BTC o SOL desde tu wallet o un exchange. Tu donación llega directamente a nuestro wallet.",
+        "errRange": "Elige un importe entre %min% y %max%.",
+        "errLimit": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
+        "errCreate": "No se pudo crear el pago en cripto. Inténtalo más tarde.",
+        "errExpired": "La página había caducado. Inténtalo de nuevo.",
+        "description": "Donación a %name%",
+        "thanks": {
+            "title": "¡Gracias por tu donación!",
+            "received": "Tu donación de %amount% se ha recibido.",
+            "pending": "Tu donación de %amount% se está confirmando en la blockchain. Puede tardar unos minutos.",
+            "cancelled": "La donación no se completó. Puedes intentarlo de nuevo cuando quieras."
+        },
+        "purposeLine": "Concepto: %purpose%",
+        "back": "Volver"
+    }
+}

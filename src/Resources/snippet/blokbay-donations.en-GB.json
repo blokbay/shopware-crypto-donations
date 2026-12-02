@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Donate in crypto",
+        "amount": "Amount",
+        "other": "Other amount (%range%)",
+        "purpose": "Purpose",
+        "email": "Email (optional)",
+        "info": "Pay with USDT, USDC, ETH, BTC or SOL from your wallet or an exchange. Your donation goes straight to our wallet.",
+        "errRange": "Please choose an amount between %min% and %max%.",
+        "errLimit": "Too many attempts. Please wait a few minutes and try again.",
+        "errCreate": "The crypto payment could not be created. Please try again later.",
+        "errExpired": "The page had expired. Please try again.",
+        "description": "Donation to %name%",
+        "thanks": {
+            "title": "Thank you for your donation!",
+            "received": "Your donation of %amount% has been received.",
+            "pending": "Your donation of %amount% is being confirmed on the blockchain. This can take a few minutes.",
+            "cancelled": "The donation was not completed. You can try again whenever you like."
+        },
+        "purposeLine": "Purpose: %purpose%",
+        "back": "Back"
+    }
+}

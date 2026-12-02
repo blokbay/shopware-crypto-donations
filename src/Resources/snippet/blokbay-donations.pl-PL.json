@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Przekaż darowiznę w krypto",
+        "amount": "Kwota",
+        "other": "Inna kwota (%range%)",
+        "purpose": "Cel",
+        "email": "E-mail (opcjonalnie)",
+        "info": "Zapłać w USDT, USDC, ETH, BTC lub SOL ze swojego portfela albo z giełdy. Twoja darowizna trafia prosto do naszego portfela.",
+        "errRange": "Wybierz kwotę od %min% do %max%.",
+        "errLimit": "Zbyt wiele prób. Odczekaj kilka minut i spróbuj ponownie.",
+        "errCreate": "Nie udało się utworzyć płatności w krypto. Spróbuj później.",
+        "errExpired": "Strona wygasła. Spróbuj ponownie.",
+        "description": "Darowizna dla %name%",
+        "thanks": {
+            "title": "Dziękujemy za darowiznę!",
+            "received": "Twoja darowizna %amount% została otrzymana.",
+            "pending": "Twoja darowizna %amount% jest potwierdzana w blockchainie. Może to potrwać kilka minut.",
+            "cancelled": "Darowizna nie została ukończona. Możesz spróbować ponownie, kiedy chcesz."
+        },
+        "purposeLine": "Cel: %purpose%",
+        "back": "Wróć"
+    }
+}

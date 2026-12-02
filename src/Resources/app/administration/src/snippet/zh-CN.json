@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "加密货币捐款",
+        "empty": "还没有加密货币捐款。",
+        "col": {
+            "date": "日期",
+            "donation": "捐款",
+            "purpose": "用途",
+            "status": "状态",
+            "email": "电子邮箱",
+            "transaction": "交易"
+        },
+        "status": {
+            "pending": "等待付款",
+            "paid": "已支付",
+            "expired": "未按时支付"
+        },
+        "total": "已收到总额",
+        "refresh": "刷新",
+        "cms": {
+            "name": "加密货币捐款按钮",
+            "description": "接受加密货币捐款（USDT、USDC、ETH、BTC、SOL），支持建议金额、自定义金额和用途。",
+            "title": "标题",
+            "amounts": "建议金额（用逗号分隔）",
+            "currency": "货币",
+            "allowCustom": "允许捐款人自己输入金额",
+            "min": "最低",
+            "max": "最高",
+            "purpose": "捐款用途",
+            "purposeHelp": "一个用途会显示为文字。多个用途用逗号分隔后会变成列表，由捐款人选择。",
+            "button": "按钮文字",
+            "thanks": "感谢信息",
+            "thanksHelp": "付款后显示给捐款人。留空则使用默认信息。",
+            "askEmail": "显示一个选填的邮箱字段",
+            "defaults": "字段留空即使用插件设置中的值。"
+        }
+    }
+}

@@ -1,0 +1,7 @@
+{% block element_blokbay_donate %}
+    <div class="cms-element-blokbay-donate">
+        {% if element.data.form is defined %}
+            {% sw_include '@BlokbayDonations/storefront/component/blokbay-donate-form.html.twig' with {donate: element.data} %}
+        {% endif %}
+    </div>
+{% endblock %}

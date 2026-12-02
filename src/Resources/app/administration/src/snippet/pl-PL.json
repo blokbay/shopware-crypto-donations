@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Darowizny w krypto",
+        "empty": "Nie ma jeszcze darowizn w krypto.",
+        "col": {
+            "date": "Data",
+            "donation": "Darowizna",
+            "purpose": "Cel",
+            "status": "Status",
+            "email": "E-mail",
+            "transaction": "Transakcja"
+        },
+        "status": {
+            "pending": "Czeka na płatność",
+            "paid": "Opłacona",
+            "expired": "Nieopłacona na czas"
+        },
+        "total": "Łącznie otrzymano",
+        "refresh": "Odśwież",
+        "cms": {
+            "name": "Przycisk darowizny w krypto",
+            "description": "Przyjmuj darowizny w krypto (USDT, USDC, ETH, BTC, SOL) z sugerowanymi kwotami, własną kwotą i celem.",
+            "title": "Tytuł",
+            "amounts": "Sugerowane kwoty (oddzielone przecinkami)",
+            "currency": "Waluta",
+            "allowCustom": "Pozwól darczyńcom wpisać własną kwotę",
+            "min": "Minimum",
+            "max": "Maksimum",
+            "purpose": "Cel darowizny",
+            "purposeHelp": "Jeden cel jest pokazywany jako tekst. Kilka celów oddzielonych przecinkami tworzy listę, z której darczyńca wybiera.",
+            "button": "Tekst przycisku",
+            "thanks": "Podziękowanie",
+            "thanksHelp": "Pokazywane darczyńcy po płatności. Zostaw puste, aby użyć domyślnej wiadomości.",
+            "askEmail": "Pokaż opcjonalne pole e-mail",
+            "defaults": "Pozostaw pole puste, aby użyć wartości z ustawień wtyczki."
+        }
+    }
+}

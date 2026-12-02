@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Kripto bağışlar",
+        "empty": "Henüz kripto bağış yok.",
+        "col": {
+            "date": "Tarih",
+            "donation": "Bağış",
+            "purpose": "Amaç",
+            "status": "Durum",
+            "email": "E-posta",
+            "transaction": "İşlem"
+        },
+        "status": {
+            "pending": "Ödeme bekleniyor",
+            "paid": "Ödendi",
+            "expired": "Zamanında ödenmedi"
+        },
+        "total": "Toplam alınan",
+        "refresh": "Yenile",
+        "cms": {
+            "name": "Kripto bağış düğmesi",
+            "description": "Önerilen tutarlar, serbest tutar ve amaç ile kripto bağış (USDT, USDC, ETH, BTC, SOL) kabul et.",
+            "title": "Başlık",
+            "amounts": "Önerilen tutarlar (virgülle ayrılmış)",
+            "currency": "Para birimi",
+            "allowCustom": "Bağışçılar kendi tutarını yazabilsin",
+            "min": "En az",
+            "max": "En çok",
+            "purpose": "Bağışın amacı",
+            "purposeHelp": "Tek bir amaç metin olarak gösterilir. Virgülle ayrılmış birden fazla amaç, bağışçının seçtiği bir listeye dönüşür.",
+            "button": "Düğme metni",
+            "thanks": "Teşekkür mesajı",
+            "thanksHelp": "Ödemeden sonra bağışçıya gösterilir. Varsayılan mesaj için boş bırak.",
+            "askEmail": "İsteğe bağlı bir e-posta alanı göster",
+            "defaults": "Eklenti ayarlarındaki değeri kullanmak için alanı boş bırakın."
+        }
+    }
+}

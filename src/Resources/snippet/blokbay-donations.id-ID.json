@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Donasi dengan kripto",
+        "amount": "Jumlah",
+        "other": "Nominal lain (%range%)",
+        "purpose": "Tujuan",
+        "email": "Email (opsional)",
+        "info": "Bayar dengan USDT, USDC, ETH, BTC, atau SOL dari wallet atau exchange kamu. Donasimu langsung masuk ke wallet kami.",
+        "errRange": "Pilih nominal antara %min% dan %max%.",
+        "errLimit": "Terlalu banyak percobaan. Tunggu beberapa menit lalu coba lagi.",
+        "errCreate": "Pembayaran kripto tidak bisa dibuat. Silakan coba lagi nanti.",
+        "errExpired": "Halaman sudah kedaluwarsa. Silakan coba lagi.",
+        "description": "Donasi untuk %name%",
+        "thanks": {
+            "title": "Terima kasih atas donasimu!",
+            "received": "Donasimu sebesar %amount% sudah diterima.",
+            "pending": "Donasimu sebesar %amount% sedang dikonfirmasi di blockchain. Ini bisa memakan beberapa menit.",
+            "cancelled": "Donasi belum selesai. Kamu bisa mencoba lagi kapan saja."
+        },
+        "purposeLine": "Tujuan: %purpose%",
+        "back": "Kembali"
+    }
+}

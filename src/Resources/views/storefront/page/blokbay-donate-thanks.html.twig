@@ -1,0 +1,17 @@
+{% sw_extends '@Storefront/storefront/base.html.twig' %}
+
+{% block base_content %}
+    {% set d = blokbayDonation %}
+    <div class="container py-5 blokbay-donate-thanks" data-blokbay-state="{{ d.state }}">
+        {% if d.state == 'cancelled' %}
+            <h1 class="h3">{{ 'blokbayDonations.title'|trans|sw_sanitize }}</h1>
+            <p class="lead">{{ 'blokbayDonations.thanks.cancelled'|trans|sw_sanitize }}</p>
+        {% else %}
+            <h1 class="h3">{{ 'blokbayDonations.thanks.title'|trans|sw_sanitize }}</h1>
+            <p class="lead">{{ (d.state == 'received' ? 'blokbayDonations.thanks.received' : 'blokbayDonations.thanks.pending')|trans({'%amount%': d.amount|currency(d.currency)})|sw_sanitize }}</p>
+            {% if d.purpose %}<p>{{ 'blokbayDonations.purposeLine'|trans({'%purpose%': d.purpose})|sw_sanitize }}</p>{% endif %}
+            {% if d.thanks and d.state == 'received' %}<p>{{ d.thanks }}</p>{% endif %}
+        {% endif %}
+        <p><a href="{{ path('frontend.home.page') }}">{{ 'blokbayDonations.back'|trans|sw_sanitize }}</a></p>
+    </div>
+{% endblock %}

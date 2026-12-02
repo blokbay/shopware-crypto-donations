@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+    <card>
+        <title>Donate button</title>
+            <title lang="it-IT">Pulsante per donare</title>
+            <title lang="fr-FR">Bouton de don</title>
+            <title lang="de-DE">Spenden-Schaltfläche</title>
+            <title lang="es-ES">Botón de donación</title>
+            <title lang="pt-BR">Botão de doação</title>
+            <title lang="ru-RU">Кнопка пожертвования</title>
+            <title lang="zh-CN">捐款按钮</title>
+            <title lang="ja-JP">寄付ボタン</title>
+            <title lang="hi-IN">दान बटन</title>
+            <title lang="ko-KR">기부 버튼</title>
+            <title lang="tr-TR">Bağış düğmesi</title>
+            <title lang="id-ID">Tombol donasi</title>
+            <title lang="ar-SA">زر التبرع</title>
+            <title lang="vi-VN">Nút quyên góp</title>
+            <title lang="pl-PL">Przycisk darowizny</title>
+
+        <input-field type="text">
+            <name>title</name>
+            <label>Title</label>
+            <label lang="it-IT">Titolo</label>
+            <label lang="fr-FR">Titre</label>
+            <label lang="de-DE">Titel</label>
+            <label lang="es-ES">Título</label>
+            <label lang="pt-BR">Título</label>
+            <label lang="ru-RU">Заголовок</label>
+            <label lang="zh-CN">标题</label>
+            <label lang="ja-JP">タイトル</label>
+            <label lang="hi-IN">शीर्षक</label>
+            <label lang="ko-KR">제목</label>
+            <label lang="tr-TR">Başlık</label>
+            <label lang="id-ID">Judul</label>
+            <label lang="ar-SA">العنوان</label>
+            <label lang="vi-VN">Tiêu đề</label>
+            <label lang="pl-PL">Tytuł</label>
+            <helpText>Default values of the donation page (/blokbay/donate) and of the "Crypto donate button" element of the Shopping Experiences; each element can change them.</helpText>
+            <helpText lang="it-IT">Valori predefiniti della pagina delle donazioni (/blokbay/donate) e dell'elemento "Crypto donate button" delle Shopping Experiences; ogni elemento può cambiarli.</helpText>
+            <helpText lang="fr-FR">Valeurs par défaut de la page de dons (/blokbay/donate) et de l'élément « Crypto donate button » des Shopping Experiences ; chaque élément peut les modifier.</helpText>
+            <helpText lang="de-DE">Standardwerte der Spendenseite (/blokbay/donate) und des Elements „Crypto donate button“ der Erlebniswelten; jedes Element kann sie ändern.</helpText>
+            <helpText lang="es-ES">Valores predeterminados de la página de donaciones (/blokbay/donate) y del elemento «Crypto donate button» de las Shopping Experiences; cada elemento puede cambiarlos.</helpText>
+            <helpText lang="pt-BR">Valores padrão da página de doações (/blokbay/donate) e do elemento "Crypto donate button" das Shopping Experiences; cada elemento pode alterá-los.</helpText>
+            <helpText lang="ru-RU">Значения по умолчанию для страницы пожертвований (/blokbay/donate) и элемента «Crypto donate button» в Shopping Experiences; каждый элемент может их изменить.</helpText>
+            <helpText lang="zh-CN">捐赠页面（/blokbay/donate）和购物体验中“Crypto donate button”元素的默认值；每个元素都可以修改。</helpText>
+            <helpText lang="ja-JP">寄付ページ（/blokbay/donate）とショッピングエクスペリエンスの「Crypto donate button」要素の既定値です。要素ごとに変更できます。</helpText>
+            <helpText lang="hi-IN">दान पेज (/blokbay/donate) और Shopping Experiences के "Crypto donate button" एलिमेंट के डिफ़ॉल्ट मान; हर एलिमेंट इन्हें बदल सकता है।</helpText>
+            <helpText lang="ko-KR">기부 페이지(/blokbay/donate)와 쇼핑 경험의 "Crypto donate button" 요소의 기본값입니다. 각 요소에서 변경할 수 있습니다.</helpText>
+            <helpText lang="tr-TR">Bağış sayfasının (/blokbay/donate) ve Alışveriş Deneyimlerindeki "Crypto donate button" öğesinin varsayılan değerleri; her öğe bunları değiştirebilir.</helpText>
+            <helpText lang="id-ID">Nilai bawaan halaman donasi (/blokbay/donate) dan elemen "Crypto donate button" di Shopping Experiences; setiap elemen dapat mengubahnya.</helpText>
+            <helpText lang="ar-SA">القيم الافتراضية لصفحة التبرعات (/blokbay/donate) ولعنصر "Crypto donate button" في Shopping Experiences؛ ويمكن لكل عنصر تغييرها.</helpText>
+            <helpText lang="vi-VN">Giá trị mặc định của trang quyên góp (/blokbay/donate) và phần tử "Crypto donate button" trong Shopping Experiences; mỗi phần tử có thể thay đổi chúng.</helpText>
+            <helpText lang="pl-PL">Wartości domyślne strony darowizn (/blokbay/donate) i elementu „Crypto donate button” w Shopping Experiences; każdy element może je zmienić.</helpText>
+        </input-field>
+
+        <input-field type="text">
+            <name>amounts</name>
+            <label>Suggested amounts</label>
+            <label lang="it-IT">Importi suggeriti</label>
+            <label lang="fr-FR">Montants suggérés</label>
+            <label lang="de-DE">Vorgeschlagene Beträge</label>
+            <label lang="es-ES">Importes sugeridos</label>
+            <label lang="pt-BR">Valores sugeridos</label>
+            <label lang="ru-RU">Предлагаемые суммы</label>
+            <label lang="zh-CN">建议金额</label>
+            <label lang="ja-JP">おすすめ金額</label>
+            <label lang="hi-IN">सुझाई गई राशियाँ</label>
+            <label lang="ko-KR">추천 금액</label>
+            <label lang="tr-TR">Önerilen tutarlar</label>
+            <label lang="id-ID">Nominal yang disarankan</label>
+            <label lang="ar-SA">المبالغ المقترحة</label>
+            <label lang="vi-VN">Số tiền gợi ý</label>
+            <label lang="pl-PL">Sugerowane kwoty</label>
+            <defaultValue>10,25,50,100</defaultValue>
+            <helpText>Separated by commas, up to 8. Example: 10,25,50,100</helpText>
+            <helpText lang="it-IT">Separati da virgole, fino a 8. Esempio: 10,25,50,100</helpText>
+            <helpText lang="fr-FR">Séparés par des virgules, jusqu'à 8. Exemple : 10,25,50,100</helpText>
+            <helpText lang="de-DE">Durch Kommas getrennt, bis zu 8. Beispiel: 10,25,50,100</helpText>
+            <helpText lang="es-ES">Separados por comas, hasta 8. Ejemplo: 10,25,50,100</helpText>
+            <helpText lang="pt-BR">Separados por vírgula, até 8. Exemplo: 10,25,50,100</helpText>
+            <helpText lang="ru-RU">Через запятую, до 8. Пример: 10,25,50,100</helpText>
+            <helpText lang="zh-CN">用逗号分隔，最多 8 个。例如：10,25,50,100</helpText>
+            <helpText lang="ja-JP">カンマ区切りで最大 8 個。例：10,25,50,100</helpText>
+            <helpText lang="hi-IN">कॉमा से अलग, अधिकतम 8। उदाहरण: 10,25,50,100</helpText>
+            <helpText lang="ko-KR">쉼표로 구분, 최대 8개. 예: 10,25,50,100</helpText>
+            <helpText lang="tr-TR">Virgülle ayrılmış, en fazla 8. Örnek: 10,25,50,100</helpText>
+            <helpText lang="id-ID">Dipisah koma, maksimal 8. Contoh: 10,25,50,100</helpText>
+            <helpText lang="ar-SA">مفصولة بفواصل، حتى 8. مثال: 10,25,50,100</helpText>
+            <helpText lang="vi-VN">Cách nhau bằng dấu phẩy, tối đa 8. Ví dụ: 10,25,50,100</helpText>
+            <helpText lang="pl-PL">Oddzielone przecinkami, do 8. Przykład: 10,25,50,100</helpText>
+        </input-field>
+
+        <input-field type="single-select">
+            <name>currency</name>
+            <label>Currency</label>
+            <label lang="it-IT">Valuta</label>
+            <label lang="fr-FR">Devise</label>
+            <label lang="de-DE">Währung</label>
+            <label lang="es-ES">Moneda</label>
+            <label lang="pt-BR">Moeda</label>
+            <label lang="ru-RU">Валюта</label>
+            <label lang="zh-CN">货币</label>
+            <label lang="ja-JP">通貨</label>
+            <label lang="hi-IN">मुद्रा</label>
+            <label lang="ko-KR">통화</label>
+            <label lang="tr-TR">Para birimi</label>
+            <label lang="id-ID">Mata uang</label>
+            <label lang="ar-SA">العملة</label>
+            <label lang="vi-VN">Tiền tệ</label>
+            <label lang="pl-PL">Waluta</label>
+            <defaultValue>USD</defaultValue>
+            <options>
+                <option><id>USD</id><name>USD</name></option>
+                <option><id>EUR</id><name>EUR</name></option>
+                <option><id>GBP</id><name>GBP</name></option>
+                <option><id>CHF</id><name>CHF</name></option>
+                <option><id>JPY</id><name>JPY</name></option>
+                <option><id>CAD</id><name>CAD</name></option>
+                <option><id>AUD</id><name>AUD</name></option>
+                <option><id>SGD</id><name>SGD</name></option>
+                <option><id>HKD</id><name>HKD</name></option>
+                <option><id>AED</id><name>AED</name></option>
+            </options>
+            <helpText>Donors pay in crypto at the current exchange rate.</helpText>
+            <helpText lang="it-IT">I donatori pagano in crypto al cambio del momento.</helpText>
+            <helpText lang="fr-FR">Les donateurs paient en crypto au taux de change du moment.</helpText>
+            <helpText lang="de-DE">Spender zahlen in Krypto zum aktuellen Wechselkurs.</helpText>
+            <helpText lang="es-ES">Los donantes pagan en cripto al tipo de cambio del momento.</helpText>
+            <helpText lang="pt-BR">Os doadores pagam em cripto pela cotação do momento.</helpText>
+            <helpText lang="ru-RU">Жертвователи платят в крипте по текущему курсу.</helpText>
+            <helpText lang="zh-CN">捐款人按当前汇率用加密货币付款。</helpText>
+            <helpText lang="ja-JP">寄付者はその時点の為替レートで暗号資産で支払います。</helpText>
+            <helpText lang="hi-IN">दानदाता मौजूदा विनिमय दर पर क्रिप्टो में भुगतान करते हैं।</helpText>
+            <helpText lang="ko-KR">기부자는 현재 환율로 암호화폐로 결제합니다.</helpText>
+            <helpText lang="tr-TR">Bağışçılar güncel kurdan kripto ile öder.</helpText>
+            <helpText lang="id-ID">Donatur membayar dengan kripto pada kurs saat itu.</helpText>
+            <helpText lang="ar-SA">يدفع المتبرعون بالعملات الرقمية بسعر الصرف الحالي.</helpText>
+            <helpText lang="vi-VN">Người quyên góp thanh toán bằng crypto theo tỷ giá hiện tại.</helpText>
+            <helpText lang="pl-PL">Darczyńcy płacą w krypto po bieżącym kursie.</helpText>
+        </input-field>
+
+        <input-field type="bool">
+            <name>allowCustom</name>
+            <label>Let donors type their own amount</label>
+            <label lang="it-IT">Permetti ai donatori di scrivere l'importo</label>
+            <label lang="fr-FR">Laisser les donateurs saisir leur montant</label>
+            <label lang="de-DE">Spender dürfen den Betrag selbst eingeben</label>
+            <label lang="es-ES">Permitir que los donantes escriban su importe</label>
+            <label lang="pt-BR">Permitir que os doadores digitem o valor</label>
+            <label lang="ru-RU">Разрешить жертвователям вводить свою сумму</label>
+            <label lang="zh-CN">允许捐款人自己输入金额</label>
+            <label lang="ja-JP">寄付者が金額を入力できるようにする</label>
+            <label lang="hi-IN">दानदाताओं को अपनी राशि लिखने दें</label>
+            <label lang="ko-KR">기부자가 금액을 직접 입력할 수 있게 하기</label>
+            <label lang="tr-TR">Bağışçılar kendi tutarını yazabilsin</label>
+            <label lang="id-ID">Izinkan donatur mengetik nominalnya sendiri</label>
+            <label lang="ar-SA">السماح للمتبرعين بكتابة المبلغ بأنفسهم</label>
+            <label lang="vi-VN">Cho phép người quyên góp tự nhập số tiền</label>
+            <label lang="pl-PL">Pozwól darczyńcom wpisać własną kwotę</label>
+            <defaultValue>true</defaultValue>
+        </input-field>
+
+        <input-field type="text">
+            <name>min</name>
+            <label>Minimum</label>
+            <label lang="it-IT">Minimo</label>
+            <label lang="fr-FR">Minimum</label>
+            <label lang="de-DE">Minimum</label>
+            <label lang="es-ES">Mínimo</label>
+            <label lang="pt-BR">Mínimo</label>
+            <label lang="ru-RU">Минимум</label>
+            <label lang="zh-CN">最低</label>
+            <label lang="ja-JP">最小</label>
+            <label lang="hi-IN">न्यूनतम</label>
+            <label lang="ko-KR">최소</label>
+            <label lang="tr-TR">En az</label>
+            <label lang="id-ID">Minimum</label>
+            <label lang="ar-SA">الحد الأدنى</label>
+            <label lang="vi-VN">Tối thiểu</label>
+            <label lang="pl-PL">Minimum</label>
+            <defaultValue>1</defaultValue>
+            <helpText>Bitcoin is offered from the equivalent of 100 USD; stablecoins from 1 USD.</helpText>
+            <helpText lang="it-IT">Bitcoin è disponibile dall'equivalente di 100 USD; le stablecoin da 1 USD.</helpText>
+            <helpText lang="fr-FR">Bitcoin est proposé à partir de l'équivalent de 100 USD ; les stablecoins à partir de 1 USD.</helpText>
+            <helpText lang="de-DE">Bitcoin wird ab dem Gegenwert von 100 USD angeboten, Stablecoins ab 1 USD.</helpText>
+            <helpText lang="es-ES">Bitcoin se ofrece desde el equivalente de 100 USD; las stablecoins desde 1 USD.</helpText>
+            <helpText lang="pt-BR">Bitcoin é oferecido a partir do equivalente a 100 USD; stablecoins a partir de 1 USD.</helpText>
+            <helpText lang="ru-RU">Bitcoin доступен от суммы, эквивалентной 100 USD; стейблкоины от 1 USD.</helpText>
+            <helpText lang="zh-CN">比特币从相当于 100 美元起可用；稳定币从 1 美元起。</helpText>
+            <helpText lang="ja-JP">ビットコインは 100 USD 相当から、ステーブルコインは 1 USD から利用できます。</helpText>
+            <helpText lang="hi-IN">Bitcoin 100 USD के बराबर राशि से उपलब्ध है; स्टेबलकॉइन 1 USD से।</helpText>
+            <helpText lang="ko-KR">비트코인은 100 USD 상당부터, 스테이블코인은 1 USD부터 가능합니다.</helpText>
+            <helpText lang="tr-TR">Bitcoin 100 USD karşılığından, stablecoin'ler 1 USD'den itibaren sunulur.</helpText>
+            <helpText lang="id-ID">Bitcoin tersedia mulai setara 100 USD; stablecoin mulai 1 USD.</helpText>
+            <helpText lang="ar-SA">يتوفر Bitcoin ابتداءً من ما يعادل 100 USD، والعملات المستقرة ابتداءً من 1 USD.</helpText>
+            <helpText lang="vi-VN">Bitcoin có từ mức tương đương 100 USD; stablecoin từ 1 USD.</helpText>
+            <helpText lang="pl-PL">Bitcoin jest dostępny od równowartości 100 USD; stablecoiny od 1 USD.</helpText>
+        </input-field>
+
+        <input-field type="text">
+            <name>max</name>
+            <label>Maximum</label>
+            <label lang="it-IT">Massimo</label>
+            <label lang="fr-FR">Maximum</label>
+            <label lang="de-DE">Maximum</label>
+            <label lang="es-ES">Máximo</label>
+            <label lang="pt-BR">Máximo</label>
+            <label lang="ru-RU">Максимум</label>
+            <label lang="zh-CN">最高</label>
+            <label lang="ja-JP">最大</label>
+            <label lang="hi-IN">अधिकतम</label>
+            <label lang="ko-KR">최대</label>
+            <label lang="tr-TR">En çok</label>
+            <label lang="id-ID">Maksimum</label>
+            <label lang="ar-SA">الحد الأقصى</label>
+            <label lang="vi-VN">Tối đa</label>
+            <label lang="pl-PL">Maksimum</label>
+            <defaultValue>10000</defaultValue>
+        </input-field>
+
+        <input-field type="text">
+            <name>purpose</name>
+            <label>Purpose of the donation</label>
+            <label lang="it-IT">Causale della donazione</label>
+            <label lang="fr-FR">Objet du don</label>
+            <label lang="de-DE">Verwendungszweck der Spende</label>
+            <label lang="es-ES">Concepto de la donación</label>
+            <label lang="pt-BR">Finalidade da doação</label>
+            <label lang="ru-RU">Назначение пожертвования</label>
+            <label lang="zh-CN">捐款用途</label>
+            <label lang="ja-JP">寄付の目的</label>
+            <label lang="hi-IN">दान का उद्देश्य</label>
+            <label lang="ko-KR">기부 목적</label>
+            <label lang="tr-TR">Bağışın amacı</label>
+            <label lang="id-ID">Tujuan donasi</label>
+            <label lang="ar-SA">غرض التبرع</label>
+            <label lang="vi-VN">Mục đích quyên góp</label>
+            <label lang="pl-PL">Cel darowizny</label>
+            <helpText>One purpose is shown as text. Several purposes, separated by commas, become a list the donor chooses from.</helpText>
+            <helpText lang="it-IT">Una causale compare come testo. Più causali, separate da virgole, diventano un elenco tra cui il donatore sceglie.</helpText>
+            <helpText lang="fr-FR">Un seul objet s'affiche en texte. Plusieurs objets, séparés par des virgules, deviennent une liste où le donateur choisit.</helpText>
+            <helpText lang="de-DE">Ein Zweck wird als Text angezeigt. Mehrere Zwecke, durch Kommas getrennt, werden zu einer Liste, aus der der Spender wählt.</helpText>
+            <helpText lang="es-ES">Un concepto se muestra como texto. Varios conceptos, separados por comas, se convierten en una lista para que el donante elija.</helpText>
+            <helpText lang="pt-BR">Uma finalidade aparece como texto. Várias finalidades, separadas por vírgula, viram uma lista para o doador escolher.</helpText>
+            <helpText lang="ru-RU">Одно назначение показывается текстом. Несколько назначений через запятую превращаются в список, из которого жертвователь выбирает.</helpText>
+            <helpText lang="zh-CN">一个用途会显示为文字。多个用途用逗号分隔后会变成列表，由捐款人选择。</helpText>
+            <helpText lang="ja-JP">目的が1つならテキストで表示されます。カンマ区切りで複数入れると、寄付者が選べるリストになります。</helpText>
+            <helpText lang="hi-IN">एक उद्देश्य टेक्स्ट के रूप में दिखता है। कॉमा से अलग कई उद्देश्य एक सूची बन जाते हैं, जिसमें से दानदाता चुनता है।</helpText>
+            <helpText lang="ko-KR">목적이 하나면 텍스트로 표시됩니다. 쉼표로 구분한 여러 목적은 기부자가 고르는 목록이 됩니다.</helpText>
+            <helpText lang="tr-TR">Tek bir amaç metin olarak gösterilir. Virgülle ayrılmış birden fazla amaç, bağışçının seçtiği bir listeye dönüşür.</helpText>
+            <helpText lang="id-ID">Satu tujuan ditampilkan sebagai teks. Beberapa tujuan, dipisah koma, menjadi daftar yang bisa dipilih donatur.</helpText>
+            <helpText lang="ar-SA">يظهر الغرض الواحد كنص. أما عدة أغراض مفصولة بفواصل فتصبح قائمة يختار منها المتبرع.</helpText>
+            <helpText lang="vi-VN">Một mục đích được hiển thị dưới dạng văn bản. Nhiều mục đích, cách nhau bằng dấu phẩy, sẽ thành danh sách để người quyên góp chọn.</helpText>
+            <helpText lang="pl-PL">Jeden cel jest pokazywany jako tekst. Kilka celów oddzielonych przecinkami tworzy listę, z której darczyńca wybiera.</helpText>
+        </input-field>
+
+        <input-field type="text">
+            <name>button</name>
+            <label>Button text</label>
+            <label lang="it-IT">Testo del pulsante</label>
+            <label lang="fr-FR">Texte du bouton</label>
+            <label lang="de-DE">Text der Schaltfläche</label>
+            <label lang="es-ES">Texto del botón</label>
+            <label lang="pt-BR">Texto do botão</label>
+            <label lang="ru-RU">Текст кнопки</label>
+            <label lang="zh-CN">按钮文字</label>
+            <label lang="ja-JP">ボタンのテキスト</label>
+            <label lang="hi-IN">बटन का टेक्स्ट</label>
+            <label lang="ko-KR">버튼 텍스트</label>
+            <label lang="tr-TR">Düğme metni</label>
+            <label lang="id-ID">Teks tombol</label>
+            <label lang="ar-SA">نص الزر</label>
+            <label lang="vi-VN">Chữ trên nút</label>
+            <label lang="pl-PL">Tekst przycisku</label>
+        </input-field>
+
+        <input-field type="bool">
+            <name>askEmail</name>
+            <label>Show an optional email field</label>
+            <label lang="it-IT">Mostra un campo email facoltativo</label>
+            <label lang="fr-FR">Afficher un champ e-mail facultatif</label>
+            <label lang="de-DE">Ein optionales E-Mail-Feld anzeigen</label>
+            <label lang="es-ES">Mostrar un campo de email opcional</label>
+            <label lang="pt-BR">Mostrar um campo de e-mail opcional</label>
+            <label lang="ru-RU">Показывать необязательное поле email</label>
+            <label lang="zh-CN">显示一个选填的邮箱字段</label>
+            <label lang="ja-JP">任意のメール欄を表示する</label>
+            <label lang="hi-IN">एक वैकल्पिक ईमेल फ़ील्ड दिखाएँ</label>
+            <label lang="ko-KR">선택 이메일 입력란 표시</label>
+            <label lang="tr-TR">İsteğe bağlı bir e-posta alanı göster</label>
+            <label lang="id-ID">Tampilkan kolom email opsional</label>
+            <label lang="ar-SA">إظهار حقل بريد إلكتروني اختياري</label>
+            <label lang="vi-VN">Hiện ô email không bắt buộc</label>
+            <label lang="pl-PL">Pokaż opcjonalne pole e-mail</label>
+            <defaultValue>true</defaultValue>
+        </input-field>
+
+        <input-field type="textarea">
+            <name>thanks</name>
+            <label>Thank-you message</label>
+            <label lang="it-IT">Messaggio di ringraziamento</label>
+            <label lang="fr-FR">Message de remerciement</label>
+            <label lang="de-DE">Dankesnachricht</label>
+            <label lang="es-ES">Mensaje de agradecimiento</label>
+            <label lang="pt-BR">Mensagem de agradecimento</label>
+            <label lang="ru-RU">Сообщение с благодарностью</label>
+            <label lang="zh-CN">感谢信息</label>
+            <label lang="ja-JP">お礼のメッセージ</label>
+            <label lang="hi-IN">धन्यवाद संदेश</label>
+            <label lang="ko-KR">감사 메시지</label>
+            <label lang="tr-TR">Teşekkür mesajı</label>
+            <label lang="id-ID">Pesan terima kasih</label>
+            <label lang="ar-SA">رسالة الشكر</label>
+            <label lang="vi-VN">Lời cảm ơn</label>
+            <label lang="pl-PL">Podziękowanie</label>
+            <helpText>Shown to the donor after the payment. Leave empty for the default message.</helpText>
+            <helpText lang="it-IT">Mostrato al donatore dopo il pagamento. Lascia vuoto per il messaggio predefinito.</helpText>
+            <helpText lang="fr-FR">Affiché au donateur après le paiement. Laisse vide pour le message par défaut.</helpText>
+            <helpText lang="de-DE">Wird dem Spender nach der Zahlung angezeigt. Leer lassen für die Standardnachricht.</helpText>
+            <helpText lang="es-ES">Se muestra al donante después del pago. Déjalo vacío para el mensaje predeterminado.</helpText>
+            <helpText lang="pt-BR">Mostrada ao doador após o pagamento. Deixe vazio para a mensagem padrão.</helpText>
+            <helpText lang="ru-RU">Показывается жертвователю после оплаты. Оставь пустым для стандартного сообщения.</helpText>
+            <helpText lang="zh-CN">付款后显示给捐款人。留空则使用默认信息。</helpText>
+            <helpText lang="ja-JP">支払い後に寄付者に表示されます。空欄にすると標準のメッセージになります。</helpText>
+            <helpText lang="hi-IN">भुगतान के बाद दानदाता को दिखाया जाता है। डिफ़ॉल्ट संदेश के लिए खाली छोड़ें।</helpText>
+            <helpText lang="ko-KR">결제 후 기부자에게 표시됩니다. 비워 두면 기본 메시지를 사용합니다.</helpText>
+            <helpText lang="tr-TR">Ödemeden sonra bağışçıya gösterilir. Varsayılan mesaj için boş bırak.</helpText>
+            <helpText lang="id-ID">Ditampilkan ke donatur setelah pembayaran. Kosongkan untuk pesan bawaan.</helpText>
+            <helpText lang="ar-SA">تظهر للمتبرع بعد الدفع. اتركها فارغة لاستخدام الرسالة الافتراضية.</helpText>
+            <helpText lang="vi-VN">Hiển thị cho người quyên góp sau khi thanh toán. Để trống để dùng lời nhắn mặc định.</helpText>
+            <helpText lang="pl-PL">Pokazywane darczyńcy po płatności. Zostaw puste, aby użyć domyślnej wiadomości.</helpText>
+        </input-field>
+    </card>
+</config>

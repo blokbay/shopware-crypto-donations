@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Crypto donations",
+        "empty": "No crypto donations yet.",
+        "col": {
+            "date": "Date",
+            "donation": "Donation",
+            "purpose": "Purpose",
+            "status": "Status",
+            "email": "Email",
+            "transaction": "Transaction"
+        },
+        "status": {
+            "pending": "Waiting for payment",
+            "paid": "Paid",
+            "expired": "Not paid in time"
+        },
+        "total": "Total received",
+        "refresh": "Refresh",
+        "cms": {
+            "name": "Crypto donate button",
+            "description": "Accept crypto donations (USDT, USDC, ETH, BTC, SOL) with suggested amounts, a custom amount and a purpose.",
+            "title": "Title",
+            "amounts": "Suggested amounts (comma separated)",
+            "currency": "Currency",
+            "allowCustom": "Let donors type their own amount",
+            "min": "Minimum",
+            "max": "Maximum",
+            "purpose": "Purpose of the donation",
+            "purposeHelp": "One purpose is shown as text. Several purposes, separated by commas, become a list the donor chooses from.",
+            "button": "Button text",
+            "thanks": "Thank-you message",
+            "thanksHelp": "Shown to the donor after the payment. Leave empty for the default message.",
+            "askEmail": "Show an optional email field",
+            "defaults": "Leave a field empty to use the value of the plugin settings."
+        }
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "Quyên góp bằng crypto",
+        "amount": "Số tiền",
+        "other": "Số tiền khác (%range%)",
+        "purpose": "Mục đích",
+        "email": "Email (không bắt buộc)",
+        "info": "Thanh toán bằng USDT, USDC, ETH, BTC hoặc SOL từ ví hoặc sàn giao dịch của bạn. Khoản quyên góp đến thẳng ví của chúng tôi.",
+        "errRange": "Vui lòng chọn số tiền từ %min% đến %max%.",
+        "errLimit": "Thử quá nhiều lần. Vui lòng đợi vài phút rồi thử lại.",
+        "errCreate": "Không thể tạo thanh toán crypto. Vui lòng thử lại sau.",
+        "errExpired": "Trang đã hết hạn. Vui lòng thử lại.",
+        "description": "Quyên góp cho %name%",
+        "thanks": {
+            "title": "Cảm ơn bạn đã quyên góp!",
+            "received": "Khoản quyên góp %amount% của bạn đã được nhận.",
+            "pending": "Khoản quyên góp %amount% của bạn đang được xác nhận trên blockchain. Việc này có thể mất vài phút.",
+            "cancelled": "Khoản quyên góp chưa hoàn tất. Bạn có thể thử lại bất cứ lúc nào."
+        },
+        "purposeLine": "Mục đích: %purpose%",
+        "back": "Quay lại"
+    }
+}

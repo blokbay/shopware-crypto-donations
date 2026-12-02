@@ -1,0 +1,23 @@
+{
+    "blokbayDonations": {
+        "title": "暗号資産で寄付する",
+        "amount": "金額",
+        "other": "その他の金額（%range%）",
+        "purpose": "目的",
+        "email": "メールアドレス（任意）",
+        "info": "USDT、USDC、ETH、BTC、SOL でウォレットや取引所から支払えます。寄付は私たちのウォレットに直接届きます。",
+        "errRange": "%min% から %max% の間で金額を選んでください。",
+        "errLimit": "試行回数が多すぎます。数分待ってからもう一度お試しください。",
+        "errCreate": "暗号資産の支払いを作成できませんでした。しばらくしてからお試しください。",
+        "errExpired": "ページの有効期限が切れていました。もう一度お試しください。",
+        "description": "%name% への寄付",
+        "thanks": {
+            "title": "ご寄付ありがとうございます！",
+            "received": "%amount% のご寄付を受け取りました。",
+            "pending": "%amount% のご寄付をブロックチェーンで確認中です。数分かかることがあります。",
+            "cancelled": "寄付は完了しませんでした。いつでもやり直せます。"
+        },
+        "purposeLine": "目的：%purpose%",
+        "back": "戻る"
+    }
+}

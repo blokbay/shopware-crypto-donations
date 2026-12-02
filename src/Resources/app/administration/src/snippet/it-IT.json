@@ -1,0 +1,38 @@
+{
+    "blokbay-donations": {
+        "title": "Donazioni in crypto",
+        "empty": "Ancora nessuna donazione in crypto.",
+        "col": {
+            "date": "Data",
+            "donation": "Donazione",
+            "purpose": "Causale",
+            "status": "Stato",
+            "email": "Email",
+            "transaction": "Transazione"
+        },
+        "status": {
+            "pending": "In attesa di pagamento",
+            "paid": "Pagata",
+            "expired": "Non pagata in tempo"
+        },
+        "total": "Totale ricevuto",
+        "refresh": "Aggiorna",
+        "cms": {
+            "name": "Pulsante dona in crypto",
+            "description": "Accetta donazioni in crypto (USDT, USDC, ETH, BTC, SOL) con importi suggeriti, importo libero e causale.",
+            "title": "Titolo",
+            "amounts": "Importi suggeriti (separati da virgole)",
+            "currency": "Valuta",
+            "allowCustom": "Permetti ai donatori di scrivere l'importo",
+            "min": "Minimo",
+            "max": "Massimo",
+            "purpose": "Causale della donazione",
+            "purposeHelp": "Una causale compare come testo. Più causali, separate da virgole, diventano un elenco tra cui il donatore sceglie.",
+            "button": "Testo del pulsante",
+            "thanks": "Messaggio di ringraziamento",
+            "thanksHelp": "Mostrato al donatore dopo il pagamento. Lascia vuoto per il messaggio predefinito.",
+            "askEmail": "Mostra un campo email facoltativo",
+            "defaults": "Lascia vuoto un campo per usare il valore delle impostazioni del plugin."
+        }
+    }
+}
