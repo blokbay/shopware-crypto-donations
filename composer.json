@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-donations",
-    "description": "Crypto donations for Shopware 6 by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
+    "description": "Decentralized Crypto Payment Gateway. Crypto donations for Shopware 6 by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "version": "1.1.0",
     "type": "shopware-platform-plugin",
     "keywords": [
