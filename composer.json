@@ -1,6 +1,6 @@
 {
     "name": "blokbay/shopware-donations",
-    "description": "Crypto donations in USDT, USDC, ETH, BTC and SOL straight to your wallet: donation page and Shopping Experiences block with suggested amounts and purposes. 1% per donation.",
+    "description": "Crypto donations for Shopware 6 by Blokbay, a decentralized crypto payment gateway: accept USDT, USDC, ETH, BTC and SOL straight to your own wallet.",
     "version": "1.0.0",
     "type": "shopware-platform-plugin",
     "keywords": [
@@ -14,7 +14,8 @@
         "usdc",
         "bitcoin",
         "non-custodial",
-        "blokbay"
+        "blokbay",
+        "decentralized crypto payment gateway"
     ],
     "license": "MIT",
     "authors": [
