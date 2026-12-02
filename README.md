@@ -1,5 +1,7 @@
 # Blokbay Crypto Donations for Shopware 6
 
+> **Decentralized crypto payment gateway** by [Blokbay](https://blokbay.com/crypto-payment-gateway): non-custodial, each payment is settled on the blockchain and goes straight to your own wallet, never to a Blokbay wallet. The 1% fee is withheld in the same transaction.
+
 **All Blokbay crypto payment plugins and guides: https://blokbay.com/crypto-payment-gateway#plugins**
 
 Accept crypto donations (USDT, USDC, ETH, BTC, SOL) straight to the wallet of your organization: Blokbay never holds the funds, fixed
