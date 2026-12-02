@@ -27,3 +27,11 @@ Krypto-Spenden direkt in das Wallet Ihrer Organisation: Spendenseite `/blokbay/d
 Erlebniswelten (Betragsvorschläge, freier Betrag mit Minimum und Maximum, Verwendungszweck, Dankesnachricht). Die Beträge werden auf dem
 Server geprüft. Blokbay verwahrt nie Gelder, 1 % pro Spende. Übersicht unter Bestellungen > Crypto donations. Benötigt „Blokbay
 Krypto-Zahlungen“ (gleiche Webhook-URL).
+
+## Test mode
+
+In the Blokbay dashboard ([Payments on your site](https://blokbay.com/dashboard/gateway)) turn on Test mode. It is off by default and turns off on its own after 24 hours. While it is on, the payments your site creates are test payments: the payment page says TEST, shows no address or QR code and has a "Simulate payment" button, which sends your site the usual payment.paid webhook with "test": true. No money moves and no fee is charged.
+
+Warning: while test mode is on, real donations on your site can also be completed without any payment. Turn it off before you go back to real sales.
+
+A real payment of 1 USD with USDC on Polygon or Base also stays available, for a few cents of network fee.
